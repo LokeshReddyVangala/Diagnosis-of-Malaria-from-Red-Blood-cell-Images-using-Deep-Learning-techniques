@@ -1,0 +1,56 @@
+1. Importing the packages
+2. Exploring the dataset 
+	-  Malaria Cell Images
+3. Image processing
+	- using ImageDataGenerator 
+		- Re-scaling the Image
+		- Shear Transformation
+		- Zooming the Image
+		- Horizontal Flip 
+		- Reshaping the Image 
+	- Feature Extraction 
+		- Reading the image
+		- Resizing the image
+		- Convert the Color
+		- Appending the image and labels
+		- Conversion to numpy value
+		- Label Encoding 
+	
+4. Building the model 
+    AlexNet
+    VGG16
+    Xception
+    ResNet50
+    DenseNet
+    CNN
+        ELM - one layer
+        ELM - Two Layer
+        LR
+        DT
+        RF
+        SVM
+        KNN
+        Voting Classifier
+5. Training the model
+6. Building the model 
+
+Flask Framework
+----------------
+ 
+7. Flask Framework with Sqlite for signup and signin
+8. Importing the packages
+9. User Upload an image for analysis
+10. The given input is preprocessed 
+11. The trained model is used for predicting the result
+12. Final Outcome is display 
+
+Dataset used : https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria 
+
+Extension
+----------
+
+In the base paper, the author mentioned to use different models for analysis the Malaria cell data, with different Deep Learning model and proposed CNN model Feature extracted model with ELM, 97% accuracy 
+
+As an extension we applied an ensemble method  combining the predictions of multiple individual models to produce a more robust and accurate final prediction. 
+However, we can further enhance the performance by exploring other ensemble techniques such as Voting Classifier in CNN based on  models, may get 98% of accuracy or above,
+As an extension we can build the front end using the flask framework for user testing and with user authentication.
